@@ -1,0 +1,7 @@
+[submodule "onchain"]
+	path = onchain
+	url = https://github.com/user/onchain.git
+
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/user/frontend.git
