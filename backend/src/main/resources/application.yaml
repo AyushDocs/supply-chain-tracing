@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: supplychaintracing
+
+  datasource:
+    url: jdbc:sqlite:supplychaintracing.db
+    driver-class-name: org.sqlite.JDBC
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    database-platform: org.hibernate.community.dialect.SQLiteDialect
+
+  sql:
+    init:
+      mode: never
+
+app:
+  rpc-url: ${VITE_BLOCKCHAIN_RPC_URL:http://127.0.0.1:8545}
+  contract-address: ${VITE_CONTRACT_ADDRESS:0x5fbdb2315678afecb367f032d93f642f64180aa3}
+  cors-origins: ${CORS_ORIGINS:http://localhost:5173}
+
+logging:
+  level:
+    com.ayush.supplychaintracing: INFO
